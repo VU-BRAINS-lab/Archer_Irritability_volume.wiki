@@ -54,9 +54,9 @@ In Mplus, use this script: _____ to extract factor scores for the irritability f
 
 * Add these lines at the end of the Mplus script in order to export the factor scores in a .dat file
 
-`savedata: FILE IS factor.dat; SAVE=FSCORES;`
+`savedata: FILE IS Irr_factor.dat; SAVE=FSCORES;`
 
-In R, use this script ____ to create a scatterplot plotting a significant region's cortical GMV and irritability factor score.
+In R, use this script [Scatterplot.R](https://github.com/VU-BRAINS-lab/Archer_Irritability_Brain/blob/main/Scatterplot.R) to create a scatterplot plotting a significant region's cortical GMV (Volume 57) and irritability factor scores.
 
 * Load data from the .dat file with the extracted factor scores and add column names (names of variables in the .dat file are listed in the Mplus output file in order)
 * Delete all data from that .dat file but for the subject IDs and the factor scores
@@ -68,7 +68,7 @@ In R, use this script ____ to create a scatterplot plotting a significant region
 * Define the covariates as factors (sex, race/ethnicity, MRI model) or as numeric (irritability, age)
 * Run model
 * Convert the fitted object to the gamViz class to use the tools in mgcViz
-* Create scatterplots for each factor separately with specific formatting and save as png files
+* Create scatterplot for irritability factor with specific formatting and save as png file
 
 # Brain Figure (Figure 3A)
 See how to create the Brain Figure [here](https://github.com/VU-BRAINS-lab/Durham_bifactor_volume/wiki/Brain-Figures).
