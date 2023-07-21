@@ -18,7 +18,7 @@ The two scripts above are examples of the 87 scripts used to analyze association
 * Specifies the analysis estimator, iterations, and type
 * Runs SEM models for individual brain volume according to the following formula: regional GMV = age + sex + race/ethnicity + MRI model + irritability
 
-## Sensitivity regional GMV analyses (Tables S4 and S5)
+# Sensitivity regional GMV analyses (Tables S4 and S5)
 In Mplus, use the following scripts:
 
 Use [LD_BifactorVol_Desikan_ICVSensitivity.inp](https://github.com/VU-BRAINS-lab/Durham_bifactor_volume/blob/master/LD_BifactorVol_Desikan_ICVSensitivity.inp) to run the intracranial volume (ICV) sensitivity analyses for the cortical regions
@@ -29,7 +29,7 @@ Use [LD_BifactorVol_Subcortical_GMVSensitivity.inp](https://github.com/VU-BRAINS
 Use [LD_BifactorVol_Subcortical_IncomeParentalEduSensitivity.inp](https://github.com/VU-BRAINS-lab/Durham_bifactor_volume/blob/master/LD_BifactorVol_Subcortical_IncomeParentalEduSensitivity.inp) to run the income and parental education sensitivity analyses for the subcortical regions
 All of the scripts above analyze associations between regional GMVs and the psychopathology factors from the bifactor model (general psychopathology, specific conduct problems, specific internalizing, and specific ADHD) controlling for the primary covariates (age, sex, race/ethnicity, MRI model), just as the primary scripts above. However, these scripts also control for the corresponding additional sensitivity covariates (ICV, total GMV, income and parental education).
 
-### Demographics (Table 1)
+# Demographics (Table 1)
 In R, use this script: [LD_BifactorVol_Demographics.R](https://github.com/VU-BRAINS-lab/Durham_bifactor_volume/blob/master/LD_BifactorVol_Demographics.R) to obtain the demographics for the final sample included in the primary analyses (N = 9,608).
 
 Load data from the .dat file and append column names
@@ -39,7 +39,7 @@ Find number and percentage of each race/ethnicity category
 Find number and percentage of each income category
 Find number and percentage of each parental education category
 
-#### Scatterplot (Figure 3B)
+# Scatterplot (Figure 3B)
 In Mplus, use this script: [LD_BifactorVol_BifactorScores.inp](https://github.com/VU-BRAINS-lab/Durham_bifactor_volume/blob/master/LD_BifactorVol_BifactorScores.inp) to extract factor scores for each psychopathology factor for each participant to use for scatterplots.
 
 Replicate the prior Mplus scripts, but run the bifactor model only without any brain volume regressions included
@@ -62,6 +62,7 @@ Run model
 Convert the fitted object to the gamViz class to use the tools in mgcViz
 Create scatterplots for each factor separately with specific formatting and save as png files
 
-##### Brain Figure (Figure 3A)
-See Brain Figures [here](https://github.com/VU-BRAINS-lab/Durham_bifactor_volume/wiki/Brain-Figures)
+# Brain Figure (Figure 3A)
+See Brain Figures [here] (https://github.com/VU-BRAINS-lab/Durham_bifactor_volume/wiki/Brain-Figures)
+
 Footer
