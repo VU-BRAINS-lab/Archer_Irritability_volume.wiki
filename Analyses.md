@@ -71,4 +71,4 @@ In R, use this script ____ to create a scatterplot plotting a significant region
 * Create scatterplots for each factor separately with specific formatting and save as png files
 
 # Brain Figure (Figure 3A)
-See Brain Figure [here] ___
+See how to create the Brain Figure [here](https://github.com/VU-BRAINS-lab/Durham_bifactor_volume/wiki/Brain-Figures).
