@@ -54,7 +54,7 @@ In Mplus, use this script: _____ to extract factor scores for the irritability f
 
 * Add these lines at the end of the Mplus script in order to export the factor scores in a .dat file
 
-`savedata: FILE IS Bifactor.dat; SAVE=FSCORES;`
+`savedata: FILE IS factor.dat; SAVE=FSCORES;`
 
 In R, use this script ____ to create a scatterplot plotting a significant region's cortical GMV and irritability factor score.
 
