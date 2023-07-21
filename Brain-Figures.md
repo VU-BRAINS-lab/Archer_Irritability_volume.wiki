@@ -1,1 +1,1 @@
-See Brain Figure [here](https://github.com/VU-BRAINS-lab/Durham_bifactor_volume/wiki/Brain-Figures)
+See how to create the Brain Figure [here](https://github.com/VU-BRAINS-lab/Durham_bifactor_volume/wiki/Brain-Figures).
