@@ -2,8 +2,8 @@
 
 In Mplus, use the following scripts:
 
-* Use ____ to run the baseline analyses for the 68 cortical regions and 19 cortical regions
-* Use ____ to run the longitudinal analyses for the 68 cortical regions and 19 subcortical regions
+* Use [Vol_1_Irr](https://github.com/VU-BRAINS-lab/Archer_Irritability_Brain/blob/main/Vol%201_Irr.inp) to run the baseline analyses for the 68 cortical regions and 19 cortical regions
+* Use [Vol_1_Irr_long](https://github.com/VU-BRAINS-lab/Archer_Irritability_Brain/blob/main/Vol_1_Irr_long.inp) to run the longitudinal analyses for the 68 cortical regions and 19 subcortical regions
 
 The two scripts above are examples of the 87 scripts used to analyze associations between regional gray matter volumes (GMV) and the irritability factor controlling for the primary covariates (age, sex, race/ethnicity, MRI model), as well as parent education, medication use, and total intracranial volume (ICV) at baseline and at first-year follow-up. Details below.
 
@@ -21,11 +21,9 @@ The two scripts above are examples of the 87 scripts used to analyze association
 
 # Sensitivity regional GMV analyses (Table S4)
 
-In Mplus, use the following script:
+In Mplus, use the same script as above to run the motion sensitivity analyses for the cortical and subcortical regions.
 
-* Use _____ to run the motion sensitivity analyses for the cortical and subcortical regions
-
-The script above analyzes associations between regional GMVs and the irritability factor controlling for the primary covariates (age, sex, race/ethnicity, MRI model, parent education, medication use, ICV), just as the primary scripts above. However, this script also controls for the corresponding additional sensitivity covariates (scanner motion).
+The script above analyzes associations between regional GMVs and the irritability factor controlling for the primary covariates (age, sex, race/ethnicity, MRI model, parent education, medication use, ICV), just as the primary script above. However, this script also controls for the corresponding additional sensitivity covariate (scanner motion).
 
 # Sex differences regional GMV analyses (Table S5)
 
