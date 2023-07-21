@@ -2,8 +2,8 @@
 
 In Mplus, use the following scripts:
 
-* Use [Vol_1_Irr](https://github.com/VU-BRAINS-lab/Archer_Irritability_Brain/blob/main/Vol%201_Irr.inp) to run the baseline analyses for the 68 cortical regions and 19 cortical regions
-* Use [Vol_1_Irr_long](https://github.com/VU-BRAINS-lab/Archer_Irritability_Brain/blob/main/Vol_1_Irr_long.inp) to run the longitudinal analyses for the 68 cortical regions and 19 subcortical regions
+* Use [Vol_1_Irr.inp](https://github.com/VU-BRAINS-lab/Archer_Irritability_Brain/blob/main/Vol%201_Irr.inp) to run the baseline analyses for the 68 cortical regions and 19 cortical regions
+* Use [Vol_1_Irr_long.inp](https://github.com/VU-BRAINS-lab/Archer_Irritability_Brain/blob/main/Vol_1_Irr_long.inp) to run the longitudinal analyses for the 68 cortical regions and 19 subcortical regions
 
 The two scripts above are examples of the 87 scripts used to analyze associations between regional gray matter volumes (GMV) and the irritability factor controlling for the primary covariates (age, sex, race/ethnicity, MRI model), as well as parent education, medication use, and total intracranial volume (ICV) at baseline and at first-year follow-up. Details below.
 
@@ -29,7 +29,7 @@ The script above analyzes associations between regional GMVs and the irritabilit
 
 In Mplus, use the following script:
 
-* Use _____ to run the analyses examining sex differences with the significant cortical regions
+* Use [Vol_7_Irr_sexdiff.inp](https://github.com/VU-BRAINS-lab/Archer_Irritability_Brain/blob/main/Vol_7_Irr_sexdiff.inp) to run the analyses examining sex differences with the significant cortical regions
 
 The script above analyzes sex differences within the significant cortical regions as defined in Table S1.
 
@@ -46,7 +46,7 @@ In R, use this script: [Demo_Irritability.R](https://github.com/VU-BRAINS-lab/Ar
 
 # Scatterplot (Figure 3B)
 
-In Mplus, use this script: _____ to extract factor scores for the irritability factor for each participant to use for a scatterplot.
+In Mplus, use this script: [Irr_Factor.inp](https://github.com/VU-BRAINS-lab/Archer_Irritability_Brain/blob/main/Irr_Factor.inp) to extract factor scores for the irritability factor for each participant to use for a scatterplot.
 
 * Replicate the prior Mplus scripts, but run the latent model only without any brain volume regressions included
 
