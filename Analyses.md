@@ -1,5 +1,12 @@
 # Primary regional GMV baseline and longitudinal analyses (Tables S1 and S2)
 
+In R, use these scripts: [Archer_IrritabilityVolume](https://github.com/VU-BRAINS-lab/Archer_Irritability_Brain/blob/main/Archer_IrritabilityVolume.R) and [Archer_Long_IrritabilityVolume](https://github.com/VU-BRAINS-lab/Archer_Irritability_Brain/blob/main/Archer_Long_IrritabilityVolume.R) to save residuals of covariates (age, sex, race/ethnicity, MRI model, parent education, medication use, total intracranial volume (ICV)) from brain volumes prior to running models in Mplus.
+
+* Load data
+* Create residuals from brain volumes for primary analysis using the covariates age, sex, race/ethnicity, MRI model, parent education, medication use, total intracranial volume (ICV)
+* Save residuals and merge with original data
+* Write as dat file to use in Mplus
+
 In Mplus, use the following scripts:
 
 * Use [Vol_1_Irr.inp](https://github.com/VU-BRAINS-lab/Archer_Irritability_Brain/blob/main/Vol%201_Irr.inp) to run the baseline analyses for the 68 cortical regions and 19 cortical regions
@@ -21,9 +28,16 @@ The two scripts above are examples of the 87 scripts used to analyze association
 
 # Sensitivity regional GMV analyses (Table S4)
 
+In R, use this script: [Archer_Irritability_Sensitivity](https://github.com/VU-BRAINS-lab/Archer_Irritability_Brain/blob/main/Archer_Irritability_Sensitivity.R) to save residuals of covariates (age, sex, race/ethnicity, MRI model, parent education, medication use, scanner motion) from brain volumes prior to running models in Mplus.
+
+* Load data
+* Create residuals from brain volumes for primary analysis using the covariates age, sex, race/ethnicity, MRI model, parent education, medication use, scanner motion
+* Save residuals and merge with original data
+* Write as dat file to use in Mplus
+
 In Mplus, use the same script as above to run the motion sensitivity analyses for the cortical and subcortical regions.
 
-The script above analyzes associations between regional GMVs and the irritability factor controlling for the primary covariates (age, sex, race/ethnicity, MRI model, parent education, medication use, ICV), just as the primary script above. However, this script also controls for the corresponding additional sensitivity covariate (scanner motion).
+This script analyzes associations between regional GMVs and the irritability factor controlling for the primary covariates (age, sex, race/ethnicity, MRI model, parent education, medication use, ICV), just as the primary script above. However, this script also controls for the corresponding additional sensitivity covariate (scanner motion).
 
 # Sex differences regional GMV analyses (Table S5)
 
@@ -32,6 +46,33 @@ In Mplus, use the following script:
 * Use [Vol_7_Irr_sexdiff.inp](https://github.com/VU-BRAINS-lab/Archer_Irritability_Brain/blob/main/Vol_7_Irr_sexdiff.inp) to run the analyses examining sex differences with the significant cortical regions
 
 The script above analyzes sex differences within the significant cortical regions as defined in Table S1.
+
+# Primary regional CT analyses (Tables S3)
+
+In R, use this script: [Archer_IrritabilityCT](https://github.com/VU-BRAINS-lab/Archer_Irritability_Brain/blob/main/Archer_IrritabilityCT.R) to save residuals of covariates (age, sex, race/ethnicity, MRI model, parent education, medication use, total intracranial volume (ICV)) from cortical regions prior to running models in Mplus.
+
+* Load data
+* Create residuals from cortical regions for primary analysis using the covariates age, sex, race/ethnicity, MRI model, parent education, medication use, total intracranial volume (ICV)
+* Save residuals and merge with original data
+* Write as dat file to use in Mplus
+
+In Mplus, use the following script: 
+
+* Use [CT_Irr_1](https://github.com/VU-BRAINS-lab/Archer_Irritability_Brain/blob/main/CT_1_Irr.inp) to run the baseline analyses for the 68 cortical regions
+
+The script above is an example of the 68 scripts used to analyze associations between regional cortical thickness and the irritability factor controlling for the primary covariates (age, sex, race/ethnicity, MRI model), as well as parent education, medication use, and total intracranial volume (ICV) at baseline. Details below.
+
+* Load the subject data from the .dat file
+* Specifies variable names in the .dat file in the correct order
+* Specifies which variables will be used in the analyses
+* Specifies which variables are categorical
+* Specifies notation for missing variables
+* Applies post-stratification weights to account for the stratification of the sample in data collection sites
+* Specifies ID variable
+* Accounts for clustering within families
+* Standardizes the brain cortical thickness variable
+* Specifies the analysis estimator, iterations, and type
+* Runs SEM models for indiviudal cortical thickness according to the following formula: regional CT = age + sex + race/ethnicity + MRI model + irritability
 
 # Demographics (Table 1)
 
