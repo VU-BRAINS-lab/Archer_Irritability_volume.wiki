@@ -37,7 +37,7 @@ The script above analyzes sex differences within the significant cortical region
 
 # Demographics (Table 1)
 
-In R, use this script: ____ to obtain the demographics for the final sample included in the primary analyses (N = 10,647).
+In R, use this script: [CA_Irr_Demographics.R](https://github.com/VU-BRAINS-lab/Archer_Irritability_Brain/blob/main/Demo_Irritability.R) to obtain the demographics for the final sample included in the primary analyses (N = 10,647).
 
 * Load data from the .dat file and append column names
 * Find mean and SD of sample age
