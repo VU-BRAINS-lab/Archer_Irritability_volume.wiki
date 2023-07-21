@@ -41,6 +41,13 @@ This script analyzes associations between regional GMVs and the irritability fac
 
 # Sex differences regional GMV analyses (Table S5)
 
+In R, use this script: [Archer_Irr_Vol_sexdiff](https://github.com/VU-BRAINS-lab/Archer_Irritability_Brain/blob/main/Archer_Irr_Vol_sexdiff.R)to create interaction variable of brain volume and sex prior to running models in Mplus.
+
+* Load data
+* Center variables
+* Create interaction variable of significant brain volume region and sex 
+* Write as dat file to use in Mplus
+
 In Mplus, use the following script:
 
 * Use [Vol_7_Irr_sexdiff.inp](https://github.com/VU-BRAINS-lab/Archer_Irritability_Brain/blob/main/Vol_7_Irr_sexdiff.inp) to run the analyses examining sex differences with the significant cortical regions
