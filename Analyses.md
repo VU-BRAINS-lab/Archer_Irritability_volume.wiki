@@ -35,7 +35,7 @@ For specificity analyses, use the following scripts:
 # Primary regional CT and SA analyses 
 
 In R, use these scripts: [Archer_IrritabilityCT](https://github.com/VU-BRAINS-lab/Archer_Irritability_Brain/blob/main/Archer_IrritabilityCT.R) 
-and [NEW_Archer_IrritabilityVolume] (https://github.com/VU-BRAINS-lab/Archer_Irritability_volume/blob/main/NEW_Archer_IrritabilityVolume.R) to create a clean dataset prior to running models in Mplus.
+and [NEW_Archer_IrritabilityVolume](https://github.com/VU-BRAINS-lab/Archer_Irritability_volume/blob/main/NEW_Archer_IrritabilityVolume.R) to create a clean dataset prior to running models in Mplus.
 
 * Load data
 * Clean dataset for Mplus
